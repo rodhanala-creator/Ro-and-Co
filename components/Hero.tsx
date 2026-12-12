@@ -6,17 +6,17 @@ export function Hero() {
   return (
     <section aria-labelledby="hero-heading" className="hero">
       <Container>
-        <div className="hero-kicker"><p className="eyebrow">Independent digital product studio</p><span className="eyebrow hero-discipline">Design & Engineering</span></div>
+        <div className="hero-kicker"><p className="eyebrow">Independent digital product studio</p><span className="eyebrow hero-discipline">Product Design & Engineering</span></div>
         <div className="hero-composition">
           <div className="hero-copy">
-            <h1 id="hero-heading" className="hero-title">Thoughtfully<br />designed.<br /><span>Built to matter.</span></h1>
+            <h1 id="hero-heading" className="hero-title">We design<br />and build<br /><span>digital products.</span></h1>
             <div className="hero-intro">
               <span className="intro-rule" aria-hidden="true" />
               <div>
-                <p>We design and develop websites, applications, and digital products for ambitious startups and growing businesses.</p>
+                <p>We help founders and teams turn an idea or a messy workflow into software people can use. From a first prototype to a product ready to launch.</p>
                 <div className="hero-actions">
-                  <a className="button-primary" href={contactHref}>Start a project <ArrowUpRight size={18} aria-hidden="true" /></a>
-                  <a className="hero-secondary" href="#services">Explore our services <ArrowDown size={16} aria-hidden="true" /></a>
+                  <a className="button-primary" href={contactHref}>Discuss your product <ArrowUpRight size={18} aria-hidden="true" /></a>
+                  <a className="hero-secondary" href="#services">See what we build <ArrowDown size={16} aria-hidden="true" /></a>
                 </div>
               </div>
             </div>

@@ -5,9 +5,9 @@ export const siteConfig = {
   // Link destination only: do not render the address as visible text.
   contactUrl: "mailto:rohianudec14@gmail.com",
   location: "United Kingdom",
-  positioning: "Independent Software & Digital Product Studio",
+  positioning: "Independent Digital Product Studio",
   description:
-    "An independent UK digital product studio designing and developing websites, software, and digital experiences for startups and growing businesses.",
+    "Ro & Co designs and builds digital products for founders and teams, from focused MVPs to web apps, internal tools and workflow automation.",
   // Set true only after the complete site has passed launch review.
   readyForIndexing: false,
   linkedinUrl: null as string | null,
@@ -15,8 +15,8 @@ export const siteConfig = {
   businessDisclosure: null as string | null,
   legalLinks: [] as { label: string; href: string }[],
   navigation: [
-    { label: "About", href: "#about" },
-    { label: "Services", href: "#services" },
+    { label: "Studio", href: "#about" },
+    { label: "What we build", href: "#services" },
     { label: "Approach", href: "#approach" },
     { label: "Products", href: "#products" },
     { label: "Contact", href: "#contact" },
