@@ -7,7 +7,7 @@ export const siteConfig = {
   location: "United Kingdom",
   positioning: "Independent Digital Product Studio",
   description:
-    "Ro & Co designs and builds digital products for founders and teams, from focused MVPs to web apps, internal tools and workflow automation.",
+    "Ro & Co is an independent digital product studio that builds and sells its own consumer apps and business tools. Our first product, ROLU, brings live captions into your browser on Windows and Mac.",
   // Set true only after the complete site has passed launch review.
   readyForIndexing: false,
   linkedinUrl: null as string | null,
