@@ -1,4 +1,5 @@
 import { CaptionStory } from "./caption-story";
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
 const process = [
@@ -22,7 +23,7 @@ export default function Home() {
             <p className="eyebrow"><span className="dot" /> Independent digital product studio</p>
             <h1 id="hero-title">Software for the<br className="hero-break" /> way you <em>work.</em></h1>
             <p className="hero-intro">We build and sell our own apps and business tools. Each one starts with a problem we’ve seen people work around.</p>
-            <a className="primary" href="#products">Meet our first product <span aria-hidden="true">↘</span></a>
+            <a className="primary" href="#products">Meet our first product <ArrowDownRight size={18} aria-hidden="true" /></a>
           </div>
           <div className="lens" aria-hidden="true">
             <div className="lens-grid" />
@@ -55,7 +56,7 @@ export default function Home() {
       <footer className="footer shell">
         <a className="wordmark" href="#top" aria-label="Ro & Co home">RO<span>&amp;</span>CO<span className="mark-period">.</span></a>
         <p>Independent digital product studio.</p>
-        <a className="footer-contact" href={siteConfig.contactUrl}>Say hello <span aria-hidden="true">↗</span></a>
+        <a className="footer-contact" href={siteConfig.contactUrl}>Say hello <ArrowUpRight size={15} aria-hidden="true" /></a>
       </footer>
     </>
   );
